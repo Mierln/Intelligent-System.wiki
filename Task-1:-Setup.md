@@ -15,7 +15,10 @@ yfinance
 Next, I ran both codes v0.1 and P1 to test out if the codes are working, and below are the screenshots to show the code running. 
 
 ![P1](https://github.com/user-attachments/assets/3c2143b3-3130-4c6a-bc2b-6e9f2e22f02b)
+P1 Screenshot
+
 ![v0.1](https://github.com/user-attachments/assets/ba161a8c-4619-41a4-aaff-3622f7dc074b)
+V0.1 Screenshot
 
 After understanding the code I could summarized the initial code v0.1 started with loading the data using the yfinance, it uses the closing price of each day. Then it pre-process the data by using the MinMaxScaler() function. Then it creates the training and testing data, the training data is the closing price of the day before the testing data.
 
